@@ -1,0 +1,6 @@
+[
+  {"name": "auth-service", "enabled": true, "replicas": 1},
+  {"name": "payments-api", "enabled": true, "replicas": 3},
+  {"name": "legacy-worker", "enabled": false, "replicas": 1},
+  {"name": "search-engine", "enabled": true, "replicas": 1}
+]

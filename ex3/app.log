@@ -1,0 +1,5 @@
+2026-12-01 INFO Server started on port 8080
+2026-12-01 WARN Disk usage at 78%
+2026-12-01 ERROR Database connection timed out
+2026-12-01 INFO Retrying connection...
+2026-12-01 ERROR Failed to authenticate service
