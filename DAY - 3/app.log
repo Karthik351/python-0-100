@@ -1,0 +1,8 @@
+2026-12-04 10:00:01 INFO Server started on port 8080
+2026-12-04 10:01:15 WARN High memory usage detected (82%)
+2026-12-04 10:02:30 ERROR Failed to connect to database: timeout
+2026-12-04 10:03:05 INFO Retrying database connection
+2026-12-04 10:03:10 INFO Database connected
+2026-12-04 10:05:42 WARN Disk usage at 85% on /var/log
+2026-12-04 10:07:19 ERROR Unhandled exception in /api/users
+2026-12-04 10:08:00 ERROR Redis connection refused
