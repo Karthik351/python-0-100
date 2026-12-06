@@ -1,0 +1,6 @@
+[
+  {"id": "ALT-101", "service": "auth-api", "metric": "cpu", "value": 95, "threshold": 80},
+  {"id": "ALT-102", "service": "billing-db", "metric": "disk", "value": 88, "threshold": 85},
+  {"id": "ALT-103", "service": "cache-redis", "metric": "memory", "value": 65, "threshold": 80},
+  {"id": "ALT-104", "service": "checkout-api", "metric": "error_rate", "value": 12, "threshold": 5}
+]

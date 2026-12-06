@@ -1,0 +1,9 @@
+{
+  "app": "payments-api",
+  "env": "staging",
+  "replicas": 5,
+  "ports": [
+    8080,
+    8443
+  ]
+}

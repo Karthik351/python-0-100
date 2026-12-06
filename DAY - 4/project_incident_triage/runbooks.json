@@ -1,0 +1,5 @@
+{
+  "auth-api": "Restart auth-api pods and check OAuth upstream latency",
+  "billing-db": "Run log rotation and expand EBS volume if disk > 90%",
+  "checkout-api": "Roll back latest deployment and inspect /api/pay traces"
+}

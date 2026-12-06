@@ -1,0 +1,5 @@
+[
+  {"name": "auth-api", "port": 8080, "replicas": 3, "env": "prod"},
+  {"name": "billing-worker", "port": 9090, "replicas": 0, "env": "prod"},
+  {"name": "frontend", "replicas": 2, "env": "staging"}
+]
