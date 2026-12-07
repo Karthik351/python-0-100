@@ -1,0 +1,6 @@
+{
+  "auth-api": 443,
+  "legacy-ftp": 21,
+  "admin-ui": 80,
+  "billing-worker": 8443
+}

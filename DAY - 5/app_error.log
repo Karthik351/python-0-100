@@ -1,0 +1,4 @@
+2026-12-06 ERROR something went wrong in auth-api
+2026-12-06 ERROR connection timeout to database
+2026-12-06 WARN high memory usage detected on worker-01
+2026-12-06 ERROR failed to process payment webhook

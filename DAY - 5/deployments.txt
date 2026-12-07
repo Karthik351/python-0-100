@@ -1,0 +1,6 @@
+  auth-api , prod , healthy
+  billing-db , prod , degraded
+
+  cache-redis , staging , healthy
+  frontend , staging , failed
+  worker-01 , prod , healthy
